@@ -1,0 +1,52 @@
+{
+  "Farm": {
+    "status": "no threshold crossing",
+    "comparisons": [
+      {
+        "month": "2025-03",
+        "ndvi": 0.6667,
+        "change": 0.0
+      },
+      {
+        "month": "2025-04",
+        "ndvi": 0.2,
+        "change": 0.0
+      },
+      {
+        "month": "2025-05",
+        "ndvi": 0.6,
+        "change": 0.0
+      }
+    ]
+  },
+  "Forest": {
+    "status": "review sustained decline",
+    "comparisons": [
+      {
+        "month": "2025-03",
+        "ndvi": 0.2857,
+        "change": -0.381
+      },
+      {
+        "month": "2025-04",
+        "ndvi": 0.0909,
+        "change": -0.5643
+      },
+      {
+        "month": "2025-05",
+        "ndvi": 0.0,
+        "change": -0.6721
+      }
+    ]
+  },
+  "Cloud": {
+    "status": "insufficient pairs",
+    "comparisons": [
+      {
+        "month": "2025-03",
+        "ndvi": 0.2857,
+        "change": -0.381
+      }
+    ]
+  }
+}

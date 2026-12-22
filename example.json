@@ -1,0 +1,131 @@
+{
+  "drop": 0.2,
+  "observations": [
+    {
+      "parcel": "Farm",
+      "date": "2024-03-15",
+      "nir": 0.5,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Farm",
+      "date": "2024-04-15",
+      "nir": 0.15,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Farm",
+      "date": "2024-05-15",
+      "nir": 0.4,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Farm",
+      "date": "2025-03-15",
+      "nir": 0.5,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Farm",
+      "date": "2025-04-15",
+      "nir": 0.15,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Farm",
+      "date": "2025-05-15",
+      "nir": 0.4,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2024-03-15",
+      "nir": 0.5,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2024-04-15",
+      "nir": 0.48,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2024-05-15",
+      "nir": 0.51,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2025-03-15",
+      "nir": 0.18,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2025-04-15",
+      "nir": 0.12,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Forest",
+      "date": "2025-05-15",
+      "nir": 0.1,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2024-03-15",
+      "nir": 0.5,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2024-04-15",
+      "nir": 0.48,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2024-05-15",
+      "nir": 0.51,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2025-03-15",
+      "nir": 0.18,
+      "red": 0.1,
+      "cloud": false
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2025-04-15",
+      "nir": 0.12,
+      "red": 0.1,
+      "cloud": true
+    },
+    {
+      "parcel": "Cloud",
+      "date": "2025-05-15",
+      "nir": 0.1,
+      "red": 0.1,
+      "cloud": true
+    }
+  ]
+}
